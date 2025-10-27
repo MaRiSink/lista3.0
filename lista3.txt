@@ -1,0 +1,66 @@
+----Zadanie 1
+SELECT
+MAX(wiek)
+FROM gracze;
+  
+
+
+
+----Zadanie 2
+SELECT
+MIN(wiek) AS min_wiek
+FROM gracze;
+  
+
+
+
+----Zadanie 3
+SELECT
+SUM(wiek) AS [suma lat]
+FROM gracze;
+  
+
+
+
+----Zadanie 4
+SELECT
+COUNT(ocena) AS [Count()]
+FROM oceny;
+  
+
+
+
+----Zadanie 5
+SELECT
+SUM(ocena)/COUNT(ocena) AS srednia_ocen
+FROM oceny;
+  
+
+
+
+----Zadanie 6
+SELECT
+ROUND(SUM(wiek)/COUNT(wiek)) AS [zaokr srednji wiek]
+FROM gracze;
+  
+
+
+
+----Zadanie 7
+SELECT
+MAX(wiek)-MIN(wiek) AS [roznica]
+FROM gracze;
+  
+
+
+
+----Zadanie 8
+SELECT
+ROUND((MIN(wiek)/(SUM(wiek)/COUNT(wiek)))*100,2)
+AS [procent wartosci minimalnej]
+FROM gracze;
+  
+
+
+
+
